@@ -1,0 +1,160 @@
+# =========================
+
+# GENERAL
+
+# =========================
+
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.pid
+.env
+.env.*
+!.env.example
+
+# =========================
+
+# NODE / NEXT.JS
+
+# =========================
+
+node_modules/
+.next/
+out/
+build/
+dist/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vercel / Next deploy
+
+.vercel
+
+# =========================
+
+# PYTHON / FASTAPI
+
+# =========================
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+
+venv/
+.venv/
+env/
+ENV/
+
+# Python packaging
+
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Testing
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checkers
+
+.mypy_cache/
+.pyre/
+.pytype/
+
+# =========================
+
+# AI / DATA / RESEARCH
+
+# =========================
+
+# Datasets
+
+data/
+datasets/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.feather
+
+# Models
+
+models/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.onnx
+*.h5
+
+# Experiment tracking
+
+mlruns/
+wandb/
+tensorboard/
+runs/
+
+# Notebooks
+
+.ipynb_checkpoints/
+
+# Generated outputs
+
+outputs/
+results/
+predictions/
+logs/
+
+# =========================
+
+# DOCKER
+
+# =========================
+
+*.dockerignore
+docker-compose.override.yml
+
+# =========================
+
+# IDE / EDITORS
+
+# =========================
+
+.vscode/
+.idea/
+*.iml
+
+# =========================
+
+# OS / MISC
+
+# =========================
+
+*.bak
+*.orig
+*.rej
+
+# =========================
+
+# SECRETS / KEYS
+
+# =========================
+
+*.pem
+*.key
+*.crt
+secrets/
+config/secrets.*
